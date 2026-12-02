@@ -1,0 +1,32 @@
+{
+  "name": "pi-bash-diff",
+  "version": "0.1.0",
+  "description": "Pi bash tool extension: show a user-friendly diff after each command",
+  "keywords": ["pi-package", "pi-extension", "bash", "diff"],
+  "license": "MIT",
+  "type": "module",
+  "author": "lruijsink",
+  "homepage": "https://github.com/lruijsink/pi-bash-diff#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lruijsink/pi-bash-diff.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lruijsink/pi-bash-diff/issues"
+  },
+  "pi": {
+    "extensions": ["./extensions/bash-diff/index.ts"]
+  },
+  "files": ["extensions", "docs", "README.md", "LICENSE", "CHANGELOG.md"],
+  "scripts": {
+    "test": "node --test \"test/*.test.ts\"",
+    "load": "node dev/load.ts"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-tui": "*"
+  },
+  "engines": {
+    "node": ">=22.18"
+  }
+}
