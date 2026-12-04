@@ -1,5 +1,9 @@
 # Changelog
 
+## [0.1.1] - 2026-12-04
+
+- Add a gallery preview image to the package manifest.
+
 ## [0.1.0] - 2026-12-02
 
 First packaged version.

@@ -1,6 +1,6 @@
 {
   "name": "pi-bash-diff",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Pi bash tool extension: show a user-friendly diff after each command",
   "keywords": ["pi-package", "pi-extension", "bash", "diff"],
   "license": "MIT",
@@ -15,7 +15,8 @@
     "url": "https://github.com/lruijsink/pi-bash-diff/issues"
   },
   "pi": {
-    "extensions": ["./extensions/bash-diff/index.ts"]
+    "extensions": ["./extensions/bash-diff/index.ts"],
+    "image": "https://raw.githubusercontent.com/lruijsink/pi-bash-diff/main/images/with.png"
   },
   "files": ["extensions", "docs", "README.md", "LICENSE", "CHANGELOG.md"],
   "scripts": {
